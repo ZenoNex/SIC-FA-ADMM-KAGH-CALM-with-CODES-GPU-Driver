@@ -247,7 +247,7 @@ make benchmark
 
 ## 📝 License
 
-[Specify your license here]
+Apache-2.0
 
 ---
 
@@ -261,9 +261,10 @@ make benchmark
 
 ## 📧 Contact
 
-[Your contact information]
+0willabusta0@gmail.com
 
 ---
 
 **Let the inverse conjugation begin.** 🚀
+
 
